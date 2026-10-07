@@ -6,6 +6,56 @@ e o versionamento é [SemVer](https://semver.org/lang/pt-BR/).
 
 ---
 
+## [1.6.0] — Stars em cópias isoladas, revisão antes de aplicar e duas placas de vídeo como uma só · 2026-10
+
+> 🚀 **Certificada e publicada na Microsoft Store.** Instaladores para Windows (`.msix`, `.exe`, `.msi`) com SHA-256 em
+> [Releases](https://github.com/StudioCodeAI/Lya-Studio-Coder/releases/tag/v1.6.0).
+
+Esta versão muda como as Stars mexem no seu código, e o quanto o hardware local aguenta. Cada entrega
+passa por uma cópia isolada do projeto e por revisão com autoria antes de tocar o seu código; quem tem
+duas placas de vídeo passa a usar as duas juntas nos modelos locais.
+
+### 🧑‍🤝‍🧑 Stars em cópias isoladas, com revisão antes de aplicar
+- **Ninguém escreve por cima de ninguém:** cada Star trabalha numa cópia isolada do projeto; o seu
+  código só é tocado depois que o trabalho está pronto.
+- **Revisão com autoria, linha a linha:** antes de aplicar, você vê um diff mostrando qual Star
+  escreveu cada trecho e decide aplicar ou descartar com um clique — nada entra sem essa aprovação.
+- **Conflito vira decisão, não bagunça:** quando duas Stars mexem no mesmo trecho, o COSMOS resolve o
+  conflito e devolve o resultado para a sua aprovação, em vez de a última escrita vencer.
+- **Corrida entre motores de IA:** peça a mesma tarefa a Stars com motores diferentes ao mesmo tempo e
+  escolha a melhor entrega, com um placar de qualidade te ajudando a decidir.
+- **Decida pelo celular:** acompanhe o andamento da missão e aprove ou recuse as entregas das Stars
+  direto do celular, em dois toques.
+- **Várias contas, sem parar por limite:** conecte mais de uma conta nos agentes de linha de comando;
+  ao esbarrar no limite de uso, a próxima tarefa segue automaticamente na próxima conta livre.
+
+### 🖥️ Duas placas de vídeo, um só cérebro
+- **Modelos locais maiores cabem de verdade:** a IDE agora enxerga a memória livre de cada placa de
+  vídeo da sua máquina e reparte o modelo entre elas — menos peso jogado para a memória RAM, bem mais
+  lenta que a memória de vídeo.
+- **Decisão vem do hardware, não do achismo:** o uso das duas placas só é proposto quando a folga de
+  cada uma sustenta o modelo; placa sem folga suficiente é ignorada, nunca sobrecarregada.
+
+### 📊 Medidor de contexto que mede de verdade
+- **O percentual que você vê agora é real**, não mais uma soma de tudo que passou pela conversa — o
+  medidor mostra a ocupação real da janela do modelo, com aviso claro quando o número é estimativa.
+- **Resumo automático antes de estourar, não depois:** a conversa é resumida ao chegar em 80% da
+  capacidade, no turno mais barato — não mais só quando já não cabia mais nada.
+- **Cada Star também mostra o próprio contexto:** durante a missão, cada Star passa a exibir quanto da
+  própria janela já usou, em tempo real.
+
+### 🔒 Modo Planejar, travado em todo lugar
+- **O modo Planejar agora impede qualquer alteração no seu código em qualquer caminho da IDE** — antes
+  a trava valia só numa das portas; um agente rodando por linha de comando podia escrever arquivo mesmo
+  com o modo Planejar ativo.
+
+### ✅ Qualidade
+- Testes automatizados novos cobrindo Stars em cópias isoladas, corrida entre motores, medidor de
+  contexto e a trava do modo Planejar · análise estática sem nenhum aviso · tudo medido ao vivo antes
+  de cada entrega.
+
+---
+
 ## [1.5.1] — Segurança e confiabilidade · 2026-09
 
 > 🔐 **Certificada e publicada na Microsoft Store.** Instaladores para Windows (`.msix`, `.exe`, `.msi`) e macOS

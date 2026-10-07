@@ -16,9 +16,9 @@
 
 <br/>
 
-[![⬇️ Download Grátis — Windows x64](https://img.shields.io/badge/⬇️_DOWNLOAD_GRÁTIS-Windows_x64_·_v1.5.1-7c3aed?style=for-the-badge&logoColor=white)](https://github.com/StudioCodeAI/Lya-Studio-Coder/releases/latest)
+[![⬇️ Download Grátis — Windows x64](https://img.shields.io/badge/⬇️_DOWNLOAD_GRÁTIS-Windows_x64_·_v1.6.0-7c3aed?style=for-the-badge&logoColor=white)](https://github.com/StudioCodeAI/Lya-Studio-Coder/releases/latest)
 &nbsp;
-[![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Instalar_v1.5.1-0078D4?style=for-the-badge&logo=microsoftstore&logoColor=white)](https://apps.microsoft.com/detail/9nrw0dwtw9z8?hl=pt-BR&gl=BR)
+[![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Instalar_v1.6.0-0078D4?style=for-the-badge&logo=microsoftstore&logoColor=white)](https://apps.microsoft.com/detail/9nrw0dwtw9z8?hl=pt-BR&gl=BR)
 &nbsp;
 [![Portal Azure SWA CDN](https://img.shields.io/badge/☁️_AZURE_CDN-black--rock-008AD7?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://black-rock-023c8940f.6.azurestaticapps.net)
 &nbsp;
@@ -41,7 +41,7 @@ winget install StudioCodeAI.LyaStudioCoder
 
 <br/>
 
-[![Versão](https://img.shields.io/badge/versão-1.5.1-7c3aed?style=flat-square)](https://github.com/StudioCodeAI/Lya-Studio-Coder/releases/latest)
+[![Versão](https://img.shields.io/badge/versão-1.6.0-7c3aed?style=flat-square)](https://github.com/StudioCodeAI/Lya-Studio-Coder/releases/latest)
 [![Plataformas](https://img.shields.io/badge/Plataformas-Windows%20%7C%20macOS-0078D6?style=flat-square&logo=windows)](https://github.com/StudioCodeAI/Lya-Studio-Coder/releases/latest)
 [![Azure Cosmos DB](https://img.shields.io/badge/Cosmos_DB-Free_Tier_$0-0089D6?style=flat-square&logo=microsoftazure)](https://github.com/StudioCodeAI/Lya-Studio-Coder)
 [![Local First](https://img.shields.io/badge/100%25-Local_First-ff0055?style=flat-square)](https://github.com/StudioCodeAI/Lya-Studio-Coder#-privacidade)
@@ -117,7 +117,7 @@ Cada módulo é uma capacidade real, testada e em uso — não maquete.
 | 🛒 **Loja de Skills + Linguagens** | Importe skills de repositórios Git (indexação real na memória vetorial). Grammars, snippets, **8+ temas de cor** (Dracula, Tokyo Night, Atom One Dark…) e icon themes — tudo instalável direto na Store. |
 | 🖥️ **Desktop Multiplataforma** | `.exe` e `.msix` para Windows e `.dmg` / `.tar.gz` para macOS (Apple Silicon & Intel). **Não exige Node.js instalado.** Instala por usuário, sem privilégio de admin. |
 | ☁️ **Nuvem Azure Cosmos DB ($0)** | Sincronização soberana de configurações, perfis, temas e estado do workspace com o **Azure Cosmos DB Free Tier** (1.000 RU/s + 25 GB vitalício sem faturamento). REST nativo com assinatura HMAC-SHA256 sem dependências pesadas e higienização estrita de segredos. |
-| 🚀 **Lya Publisher & Azure Ops** | Dashboard integrado para publicar na **Microsoft Store** e distribuir na CDN do **Azure Static Web Apps** sem sair da IDE: build MSIX + upload + Partner Center + controle de custo zero ($0.00 spend guard). **Versão v1.5.1 oficialmente publicada na loja.** 📘 [Guia da esteira](docs/ESTEIRA_AUTONOMA_PUBLISHER_AZURE.md) |
+| 🚀 **Lya Publisher & Azure Ops** | Dashboard integrado para publicar na **Microsoft Store** e distribuir na CDN do **Azure Static Web Apps** sem sair da IDE: build MSIX + upload + Partner Center + controle de custo zero ($0.00 spend guard). **Versão v1.6.0 oficialmente publicada na loja.** 📘 [Guia da esteira](docs/ESTEIRA_AUTONOMA_PUBLISHER_AZURE.md) |
 | 🌍 **Interface em 9 idiomas** | Português, Inglês, Espanhol, Alemão, Francês, Japonês, Coreano, Russo e Chinês nativos via `i18next` em **toda** a IDE — Chat, Orquestração, Editor, Terminal, Loja, Memória, Publisher e Configurações. **2220 chaves i18n em paridade nos 9 idiomas** (PT, EN, ES, DE, FR, JA, KO, RU, ZH), conferidas por auditoria automática a cada build. |
 | 🔌 **MCP Bidirecional** | A IDE é **cliente MCP** (consome ferramentas de servidores externos) E **servidor MCP** (qualquer cliente MCP compatível conecta e usa missão/SBB/CURE como tools). |
 | ⚡ **Quick-Launch de CLIs** | Suas CLIs de IA (incluindo a LyaCode) viram ícones de 1 clique na TopBar — com o glifo da marca real. |
@@ -192,6 +192,34 @@ O COSMOS (Maestro) aguardando resposta de uma Star que travou por limite de toke
 Sem C5CP:  Star 2 trava → COSMOS fica pendurado → timeout → falha de missão
 Com C5CP:  Star 2 trava → AMT detecta → aguarda 42s → retoma → COSMOS recebe resposta normal
 ```
+
+## 🧑‍🤝‍🧑 v1.6.0 — Stars em cópias isoladas, revisão antes de aplicar e duas placas de vídeo como uma só
+
+> Esta versão muda como as Stars mexem no seu código e o quanto o hardware local aguenta. Cada entrega passa
+> por uma cópia isolada do projeto e por revisão com autoria antes de tocar o seu código; quem tem duas placas
+> de vídeo passa a usar as duas juntas nos modelos locais. Instaladores em
+> [Releases](https://github.com/StudioCodeAI/Lya-Studio-Coder/releases/tag/v1.6.0); **certificada e publicada na Microsoft Store**.
+
+- 🧑‍🤝‍🧑 **Ninguém escreve por cima de ninguém:** cada Star trabalha numa cópia isolada do projeto; o seu código
+  só é tocado depois que o trabalho está pronto.
+- 🔍 **Revisão com autoria, linha a linha:** antes de aplicar, você vê qual Star escreveu cada trecho e decide
+  aplicar ou descartar com um clique — nada entra sem a sua aprovação.
+- ⚖️ **Conflito vira decisão, não bagunça:** quando duas Stars mexem no mesmo trecho, o COSMOS resolve e devolve
+  o resultado para a sua aprovação, em vez de a última escrita vencer.
+- 🏁 **Corrida entre motores de IA:** peça a mesma tarefa a Stars com motores diferentes e escolha a melhor
+  entrega, com um placar de qualidade para ajudar na decisão.
+- 📱 **Decida pelo celular:** acompanhe a missão e aprove ou recuse entregas direto do celular, em dois toques.
+- 🔁 **Várias contas, sem parar por limite:** conecte mais de uma conta nos agentes de linha de comando; ao
+  esbarrar no limite de uso, a tarefa segue na próxima conta livre.
+- 🖥️ **Duas placas de vídeo, um só cérebro:** a IDE enxerga a memória livre de cada placa e reparte o modelo
+  local entre elas — menos peso na RAM, bem mais lenta. Placa sem folga suficiente é ignorada, nunca
+  sobrecarregada.
+- 📊 **Medidor de contexto de verdade:** o percentual mostra a ocupação real da janela do modelo; a conversa é
+  resumida aos 80%, antes de estourar, e cada Star exibe o próprio contexto em tempo real.
+- 🔒 **Modo Planejar travado em todo lugar:** nenhum caminho da IDE altera o seu código com o Planejar ativo,
+  inclusive agentes rodando por linha de comando.
+
+📋 [Changelog completo da 1.6.0](CHANGELOG.md#160--stars-em-cópias-isoladas-revisão-antes-de-aplicar-e-duas-placas-de-vídeo-como-uma-só--2026-10)
 
 ## 🔐 v1.5.1 — Segurança e confiabilidade
 
@@ -626,12 +654,14 @@ antiga, **a nota desceu**: número que só sobe não é medição, é propaganda
 
 ## ⬇️ Download
 
-> 🔐 **Novo: [v1.5.1 — Segurança e confiabilidade](https://github.com/StudioCodeAI/Lya-Studio-Coder/releases/tag/v1.5.1)** — endurecimento de segurança do servidor local, credenciais protegidas contra perda e Stop que encerra também as CLIs de agente. Certificada e publicada na Microsoft Store, com instaladores diretos abaixo. [Veja o que muda →](CHANGELOG.md#151--segurança-e-confiabilidade--2026-09)
+> 🧑‍🤝‍🧑 **Novo: [v1.6.0 — Stars em cópias isoladas](https://github.com/StudioCodeAI/Lya-Studio-Coder/releases/tag/v1.6.0)** — revisão com autoria antes de aplicar, corrida entre motores, aprovação pelo celular, duas placas de vídeo como uma só e Modo Planejar travado em todo lugar. [Veja o que muda →](CHANGELOG.md#160--stars-em-cópias-isoladas-revisão-antes-de-aplicar-e-duas-placas-de-vídeo-como-uma-só--2026-10)
+
+> 🔐 **Anterior: [v1.5.1 — Segurança e confiabilidade](https://github.com/StudioCodeAI/Lya-Studio-Coder/releases/tag/v1.5.1)** — endurecimento de segurança do servidor local, credenciais protegidas contra perda e Stop que encerra também as CLIs de agente. Certificada e publicada na Microsoft Store, com instaladores diretos abaixo. [Veja o que muda →](CHANGELOG.md#151--segurança-e-confiabilidade--2026-09)
 
 > 🚀 **Base da 1.5.x: v1.5.0 — COSMOS Interactive v3** — a orquestração que aparece, lembra com critério e nunca se cala: nova sala de comando, missão que parte em menos de 1 segundo, memória com julgamento e Stop de verdade. [Veja o que muda →](CHANGELOG.md#150--cosmos-interactive-v3-a-orquestração-que-aparece-lembra-com-critério-e-nunca-se-cala--2026-09)
 
 > 🏪 **Publicada na Microsoft Store** — instale com um clique, sem aviso de SmartScreen e com atualização automática: **[apps.microsoft.com → Lya Studio Coder](https://apps.microsoft.com/detail/9nrw0dwtw9z8?hl=pt-BR&gl=BR)**.
-> A **v1.5.1 está oficialmente certificada e publicada** (App ID `9NRW0DWTW9Z8`, Status: Published). O MSIX é **assinado digitalmente pela própria Microsoft** na certificação — segurança e integridade nativas.
+> A **v1.6.0 está oficialmente certificada e publicada** (App ID `9NRW0DWTW9Z8`, Status: Published). O MSIX é **assinado digitalmente pela própria Microsoft** na certificação — segurança e integridade nativas.
 
 > ☁️ **Portal Azure CDN (Alta Velocidade)** — distribuidor global com SSL gerenciado gratuito: **[black-rock-023c8940f.6.azurestaticapps.net](https://black-rock-023c8940f.6.azurestaticapps.net)**.
 
@@ -644,11 +674,11 @@ Prefere o instalador direto? A versão mais recente está sempre em **[Releases]
 
 | Instalador | Plataforma / Para quem | Tamanho | SHA-256 |
 |---|---|:---:|---|
-| [**`LyaStudioCoder_1.5.1.0_x64.msix`**](https://github.com/StudioCodeAI/Lya-Studio-Coder/releases/download/v1.5.1/LyaStudioCoder_1.5.1.0_x64.msix) | Windows 10/11 x64 (Microsoft Store & Sideload) | 99.83 MB | `B7DFEC89…3478A648` |
-| [**`Lya.Studio.Coder_1.5.1_x64-setup.exe`**](https://github.com/StudioCodeAI/Lya-Studio-Coder/releases/download/v1.5.1/Lya.Studio.Coder_1.5.1_x64-setup.exe) | Windows 10/11 x64 (Instalador NSIS) | 63.06 MB | `AA86697D…5E5B8859` |
-| [**`Lya.Studio.Coder_1.5.1_x64_en-US.msi`**](https://github.com/StudioCodeAI/Lya-Studio-Coder/releases/download/v1.5.1/Lya.Studio.Coder_1.5.1_x64_en-US.msi) | Windows 10/11 x64 (Instalador MSI corporativo) | 93.81 MB | `314C45F2…0F7A1244` |
-| [**`LyaStudioCoder-macOS-arm64-v1.5.1.dmg`**](https://github.com/StudioCodeAI/Lya-Studio-Coder/releases/download/v1.5.1/LyaStudioCoder-macOS-arm64-v1.5.1.dmg) | macOS Apple Silicon (Instalador DMG Drag-to-Applications) | 66.84 MB | `22FA4204…9F7212D3` |
-| [**`LyaStudioCoder-macOS-arm64-v1.5.1.tar.gz`**](https://github.com/StudioCodeAI/Lya-Studio-Coder/releases/download/v1.5.1/LyaStudioCoder-macOS-arm64-v1.5.1.tar.gz) | macOS Apple Silicon (Portátil .app comprimido) | 51.04 MB | `90BCC9BE…363D8AB0` |
+| [**`LyaStudioCoder_1.6.0.0_x64.msix`**](https://github.com/StudioCodeAI/Lya-Studio-Coder/releases/download/v1.6.0/LyaStudioCoder_1.6.0.0_x64.msix) | Windows 10/11 x64 (Microsoft Store & Sideload) | 100.19 MB | `59365356…7B2AD3` |
+| [**`Lya.Studio.Coder_1.6.0_x64-setup.exe`**](https://github.com/StudioCodeAI/Lya-Studio-Coder/releases/download/v1.6.0/Lya.Studio.Coder_1.6.0_x64-setup.exe) | Windows 10/11 x64 (Instalador NSIS) | 63.31 MB | `6155A032…73173322` |
+| [**`Lya.Studio.Coder_1.6.0_x64_en-US.msi`**](https://github.com/StudioCodeAI/Lya-Studio-Coder/releases/download/v1.6.0/Lya.Studio.Coder_1.6.0_x64_en-US.msi) | Windows 10/11 x64 (Instalador MSI corporativo) | 94.15 MB | `45D1C09E…1143AE` |
+| [**`LyaStudioCoder-macOS-arm64-v1.5.1.dmg`**](https://github.com/StudioCodeAI/Lya-Studio-Coder/releases/download/v1.5.1/LyaStudioCoder-macOS-arm64-v1.5.1.dmg) | macOS Apple Silicon (Instalador DMG · última versão macOS: v1.5.1) | 66.84 MB | `22FA4204…9F7212D3` |
+| [**`LyaStudioCoder-macOS-arm64-v1.5.1.tar.gz`**](https://github.com/StudioCodeAI/Lya-Studio-Coder/releases/download/v1.5.1/LyaStudioCoder-macOS-arm64-v1.5.1.tar.gz) | macOS Apple Silicon (Portátil .app comprimido · última versão macOS: v1.5.1) | 51.04 MB | `90BCC9BE…363D8AB0` |
 
 **Requisitos:** Windows 10/11 x64 · macOS Apple Silicon (M1/M2/M3/M4) · Runtime embutido · Sem dependências externas
 
@@ -656,23 +686,23 @@ Prefere o instalador direto? A versão mais recente está sempre em **[Releases]
 <summary>🔐 SHA-256 completos para verificação</summary>
 
 ```
-LyaStudioCoder_1.5.1.0_x64.msix
-B7DFEC8968739C1699249DCA27054BA8B1479E6D6AE4CD8BB218E61E3478A648
+LyaStudioCoder_1.6.0.0_x64.msix
+59365356C3F44D274C2303C3695B9E58E6ACCAB7C4EF27B74FFA0FD2157B2AD3
 
-Lya.Studio.Coder_1.5.1_x64-setup.exe
-AA86697DB0A54B2AE806D8D703FFBDFAC78AED443D5517354F867A625E5B8859
+Lya.Studio.Coder_1.6.0_x64-setup.exe
+6155A032801E3095B1873E6B763C2304E9B8928E1C62CD16572D543693173322
 
-Lya.Studio.Coder_1.5.1_x64_en-US.msi
-314C45F23A6F4D1DFF2EB58D5F3EA1A8938EBEF0D1420AFC9884E74C0F7A1244
+Lya.Studio.Coder_1.6.0_x64_en-US.msi
+45D1C09E8993C09B5D2382F33DA7B1827D2409166F3AA45786758424461143AE
 
-LyaStudioCoder-macOS-arm64-v1.5.1.dmg
+LyaStudioCoder-macOS-arm64-v1.5.1.dmg (última versão macOS)
 22FA4204A44E88D6AE80B8C2F48E4CCC427253C100B069C2A61902A29F7212D3
 
 LyaStudioCoder-macOS-arm64-v1.5.1.tar.gz
 90BCC9BEA8D653CECFA88A0E8357220285006050952420948A40E86D363D8AB0
 ```
 
-Verificar no Windows (PowerShell): `Get-FileHash "LyaStudioCoder_1.5.1.0_x64.msix" -Algorithm SHA256`
+Verificar no Windows (PowerShell): `Get-FileHash "LyaStudioCoder_1.6.0.0_x64.msix" -Algorithm SHA256`
 Verificar no macOS (Terminal): `shasum -a 256 LyaStudioCoder-macOS-arm64-v1.5.1.dmg`
 </details>
 
@@ -729,6 +759,8 @@ Verificar no macOS (Terminal): `shasum -a 256 LyaStudioCoder-macOS-arm64-v1.5.1.
 - [x] ✅ **v1.5.0 na Microsoft Store** — **certificada e publicada** (App ID `9NRW0DWTW9Z8`, Status: Published)
 - [x] ✅ **v1.5.1 — Segurança e confiabilidade** — endurecimento do servidor local, credenciais protegidas contra perda, Stop nas CLIs de agente e status real da certificação no Publisher · **🚀 versão de produção oficial**
 - [x] ✅ **v1.5.1 na Microsoft Store** — **certificada e publicada** (App ID `9NRW0DWTW9Z8`, Status: Published)
+- [x] ✅ **v1.6.0 — Stars em cópias isoladas, revisão antes de aplicar e duas placas de vídeo como uma só** — revisão com autoria linha a linha, corrida entre motores, aprovação pelo celular, GPU dupla para modelos locais, medidor de contexto real e modo Planejar travado em todo lugar · **🚀 versão de produção oficial**
+- [x] ✅ **v1.6.0 na Microsoft Store** — **certificada e publicada** (App ID `9NRW0DWTW9Z8`, Status: Published)
 - [ ] 🔜 **Motor de execução unificado** — cancelamento, contexto e segurança idênticos no chat, na missão e nas CLIs de agente
 - [ ] 🔄 Navegação externa plena no painel embutido (hoje beta, só no app instalado)
 - [ ] 🔄 Mais cobertura de extensões JS (linters, language servers)
@@ -774,7 +806,7 @@ A Lya é construída com dedicação — e com muito token de IA. Se ela te ajud
 
 ➡️ **Pronto para consolidar seu fluxo de IA?**
 
-[![BAIXE A VERSÃO MAIS RECENTE](https://img.shields.io/badge/⬇️_BAIXE_A_VERSÃO_MAIS_RECENTE-Windows_x64_·_v1.5.1-7c3aed?style=for-the-badge&logoColor=white)](https://github.com/StudioCodeAI/Lya-Studio-Coder/releases/latest)
+[![BAIXE A VERSÃO MAIS RECENTE](https://img.shields.io/badge/⬇️_BAIXE_A_VERSÃO_MAIS_RECENTE-Windows_x64_·_v1.6.0-7c3aed?style=for-the-badge&logoColor=white)](https://github.com/StudioCodeAI/Lya-Studio-Coder/releases/latest)
 
 *Um cockpit. Todas as suas IAs. Sua máquina. Seu controle.*
 
