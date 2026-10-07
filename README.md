@@ -37,12 +37,12 @@
 ```bash
 winget install StudioCodeAI.LyaStudioCoder
 ```
-*(Ou instale via [Microsoft Store](https://apps.microsoft.com/detail/9nrw0dwtw9z8?hl=pt-BR&gl=BR) / [Portal Azure CDN (Windows & Mac)](https://black-rock-023c8940f.6.azurestaticapps.net) / [Download Direto](https://github.com/StudioCodeAI/Lya-Studio-Coder/releases/latest))*
+*(Ou instale via [Microsoft Store](https://apps.microsoft.com/detail/9nrw0dwtw9z8?hl=pt-BR&gl=BR) / [Portal Azure CDN](https://black-rock-023c8940f.6.azurestaticapps.net) / [Download Direto](https://github.com/StudioCodeAI/Lya-Studio-Coder/releases/latest))*
 
 <br/>
 
 [![Versão](https://img.shields.io/badge/versão-1.6.0-7c3aed?style=flat-square)](https://github.com/StudioCodeAI/Lya-Studio-Coder/releases/latest)
-[![Plataformas](https://img.shields.io/badge/Plataformas-Windows%20%7C%20macOS-0078D6?style=flat-square&logo=windows)](https://github.com/StudioCodeAI/Lya-Studio-Coder/releases/latest)
+[![Plataformas](https://img.shields.io/badge/Plataformas-Windows-0078D6?style=flat-square&logo=windows)](https://github.com/StudioCodeAI/Lya-Studio-Coder/releases/latest)
 [![Azure Cosmos DB](https://img.shields.io/badge/Cosmos_DB-Free_Tier_$0-0089D6?style=flat-square&logo=microsoftazure)](https://github.com/StudioCodeAI/Lya-Studio-Coder)
 [![Local First](https://img.shields.io/badge/100%25-Local_First-ff0055?style=flat-square)](https://github.com/StudioCodeAI/Lya-Studio-Coder#-privacidade)
 [![Gratuito](https://img.shields.io/badge/Gratuito-para_avaliar-22c55e?style=flat-square)](https://github.com/StudioCodeAI/Lya-Studio-Coder/releases/latest)
@@ -115,7 +115,7 @@ Cada módulo é uma capacidade real, testada e em uso — não maquete.
 | 🔗 **n8n Live + Pipeline RAG** | Servidor n8n gerenciado + editor de pipeline RAG que recupera memória, dispara LLM com contexto e publica resultado. |
 | 🔒 **LSCode Keychain** | Gerenciador centralizado de chaves API (Carteira cifrada AES-256-GCM). Fonte única da verdade para todos os provedores — seus segredos ficam só na sua máquina. |
 | 🛒 **Loja de Skills + Linguagens** | Importe skills de repositórios Git (indexação real na memória vetorial). Grammars, snippets, **8+ temas de cor** (Dracula, Tokyo Night, Atom One Dark…) e icon themes — tudo instalável direto na Store. |
-| 🖥️ **Desktop Multiplataforma** | `.exe` e `.msix` para Windows e `.dmg` / `.tar.gz` para macOS (Apple Silicon & Intel). **Não exige Node.js instalado.** Instala por usuário, sem privilégio de admin. |
+| 🖥️ **Desktop Multiplataforma** | `.exe`, `.msi` e `.msix` para Windows 10/11 x64. **Não exige Node.js instalado.** Instala por usuário, sem privilégio de admin. |
 | ☁️ **Nuvem Azure Cosmos DB ($0)** | Sincronização soberana de configurações, perfis, temas e estado do workspace com o **Azure Cosmos DB Free Tier** (1.000 RU/s + 25 GB vitalício sem faturamento). REST nativo com assinatura HMAC-SHA256 sem dependências pesadas e higienização estrita de segredos. |
 | 🚀 **Lya Publisher & Azure Ops** | Dashboard integrado para publicar na **Microsoft Store** e distribuir na CDN do **Azure Static Web Apps** sem sair da IDE: build MSIX + upload + Partner Center + controle de custo zero ($0.00 spend guard). **Versão v1.6.0 oficialmente publicada na loja.** 📘 [Guia da esteira](docs/ESTEIRA_AUTONOMA_PUBLISHER_AZURE.md) |
 | 🌍 **Interface em 9 idiomas** | Português, Inglês, Espanhol, Alemão, Francês, Japonês, Coreano, Russo e Chinês nativos via `i18next` em **toda** a IDE — Chat, Orquestração, Editor, Terminal, Loja, Memória, Publisher e Configurações. **2220 chaves i18n em paridade nos 9 idiomas** (PT, EN, ES, DE, FR, JA, KO, RU, ZH), conferidas por auditoria automática a cada build. |
@@ -242,7 +242,7 @@ Com C5CP:  Star 2 trava → AMT detecta → aguarda 42s → retoma → COSMOS re
 
 > **A orquestração que aparece, lembra com critério e nunca se cala.** A 1.5.0 é a maior evolução do COSMOS
 > desde que ele nasceu — tudo construído pela **Studio Code AI**, do motor à interface. **Certificada e publicada**
-> na Microsoft Store, com instaladores para Windows e macOS em [Releases](https://github.com/StudioCodeAI/Lya-Studio-Coder/releases/latest).
+> na Microsoft Store, com instaladores para Windows em [Releases](https://github.com/StudioCodeAI/Lya-Studio-Coder/releases/latest).
 
 - 🎛️ **Nova sala de comando (Interactive v3):** Cockpit Mission Control com borda viva, frota e mapa da equipe
   numa visão só, átomo orbital com o COSMOS no centro e as Stars em órbita, Onboarding v3 e o **NeuroCORE
@@ -677,10 +677,8 @@ Prefere o instalador direto? A versão mais recente está sempre em **[Releases]
 | [**`LyaStudioCoder_1.6.0.0_x64.msix`**](https://github.com/StudioCodeAI/Lya-Studio-Coder/releases/download/v1.6.0/LyaStudioCoder_1.6.0.0_x64.msix) | Windows 10/11 x64 (Microsoft Store & Sideload) | 100.19 MB | `59365356…7B2AD3` |
 | [**`Lya.Studio.Coder_1.6.0_x64-setup.exe`**](https://github.com/StudioCodeAI/Lya-Studio-Coder/releases/download/v1.6.0/Lya.Studio.Coder_1.6.0_x64-setup.exe) | Windows 10/11 x64 (Instalador NSIS) | 63.31 MB | `6155A032…73173322` |
 | [**`Lya.Studio.Coder_1.6.0_x64_en-US.msi`**](https://github.com/StudioCodeAI/Lya-Studio-Coder/releases/download/v1.6.0/Lya.Studio.Coder_1.6.0_x64_en-US.msi) | Windows 10/11 x64 (Instalador MSI corporativo) | 94.15 MB | `45D1C09E…1143AE` |
-| [**`LyaStudioCoder-macOS-arm64-v1.5.1.dmg`**](https://github.com/StudioCodeAI/Lya-Studio-Coder/releases/download/v1.5.1/LyaStudioCoder-macOS-arm64-v1.5.1.dmg) | macOS Apple Silicon (Instalador DMG · última versão macOS: v1.5.1) | 66.84 MB | `22FA4204…9F7212D3` |
-| [**`LyaStudioCoder-macOS-arm64-v1.5.1.tar.gz`**](https://github.com/StudioCodeAI/Lya-Studio-Coder/releases/download/v1.5.1/LyaStudioCoder-macOS-arm64-v1.5.1.tar.gz) | macOS Apple Silicon (Portátil .app comprimido · última versão macOS: v1.5.1) | 51.04 MB | `90BCC9BE…363D8AB0` |
 
-**Requisitos:** Windows 10/11 x64 · macOS Apple Silicon (M1/M2/M3/M4) · Runtime embutido · Sem dependências externas
+**Requisitos:** Windows 10/11 x64 · Runtime embutido · Sem dependências externas
 
 <details>
 <summary>🔐 SHA-256 completos para verificação</summary>
@@ -694,16 +692,9 @@ Lya.Studio.Coder_1.6.0_x64-setup.exe
 
 Lya.Studio.Coder_1.6.0_x64_en-US.msi
 45D1C09E8993C09B5D2382F33DA7B1827D2409166F3AA45786758424461143AE
-
-LyaStudioCoder-macOS-arm64-v1.5.1.dmg (última versão macOS)
-22FA4204A44E88D6AE80B8C2F48E4CCC427253C100B069C2A61902A29F7212D3
-
-LyaStudioCoder-macOS-arm64-v1.5.1.tar.gz
-90BCC9BEA8D653CECFA88A0E8357220285006050952420948A40E86D363D8AB0
 ```
 
 Verificar no Windows (PowerShell): `Get-FileHash "LyaStudioCoder_1.6.0.0_x64.msix" -Algorithm SHA256`
-Verificar no macOS (Terminal): `shasum -a 256 LyaStudioCoder-macOS-arm64-v1.5.1.dmg`
 </details>
 
 > ⚠️ **SmartScreen:** o `.exe`/`.msi` pode exibir aviso de "editor desconhecido" — clique em **Mais informações → Executar assim mesmo**. Quer instalação sem nenhum aviso? Use a **[Microsoft Store](https://apps.microsoft.com/detail/9nrw0dwtw9z8?hl=pt-BR&gl=BR)** — o pacote MSIX é assinado pela própria Microsoft na certificação. A autoria e integridade de cada instalador ficam registradas com o **SHA-256** para conferência.
