@@ -608,90 +608,108 @@
             </section>
 
             <!-- 13 -->
-            <section id="memoria">
+                        <section id="memoria">
                 <h2><span class="num">13</span>Memória Deep</h2>
-                <p class="manual-lead">O que a IDE aprende sobre o seu projeto fica — e volta na próxima sessão.</p>
+                <p class="manual-lead">O painel de memória reúne busca, consulta, ingestão, motores e controles de armazenamento. O que aparece depende dos backends configurados.</p>
+
+                <h3>Antes de usar</h3>
+                <p>
+                    Confira o indicador de estado do Core5/NeuroCORE no alto do painel. Use
+                    <strong>Sincronizar Core5</strong> quando a conexão MCP estiver configurada. Os
+                    contadores e estados dos motores mostram o que está ativo nesta instalação; eles
+                    podem variar de uma máquina para outra.
+                </p>
 
                 <h3>As abas do painel</h3>
                 <div class="table-scroll">
                     <table>
                         <thead><tr><th>Aba</th><th>O que você faz nela</th></tr></thead>
                         <tbody>
-                            <tr><td><strong>Memórias</strong></td><td>Ver o que está guardado, por coleção e por importância</td></tr>
-                            <tr><td><strong>Busca</strong></td><td>Busca semântica — encontra por sentido, não por palavra exata</td></tr>
-                            <tr><td><strong>Inbox</strong></td><td>Jogar texto para dentro da memória na hora (nome + conteúdo)</td></tr>
-                            <tr><td><strong>Motores</strong></td><td>Status real de cada engrenagem: banco vetorial, modelos, embeddings</td></tr>
-                            <tr><td><strong>Filesystem</strong></td><td>Pastas monitoradas — ingestão automática com dedup por hash</td></tr>
-                            <tr><td><strong>Config</strong></td><td>Conectar instância local ou externa, porta, coleções, prefixo</td></tr>
-                            <tr><td><strong>Gerir</strong></td><td>Revisar e <strong>apagar</strong> — a memória também precisa esquecer</td></tr>
+                            <tr><td><strong>Atlas</strong></td><td>Explorar o grafo de relações. Pesquise por sentido, filtre por Core, Working, Decisões, Cicatrizes ou Arquivo e selecione um nó para ler a memória e suas relações.</td></tr>
+                            <tr><td><strong>Memórias</strong></td><td>Consultar os contadores e as categorias episódica, semântica, procedural e identidade.</td></tr>
+                            <tr><td><strong>Busca</strong></td><td>Pesquisar semanticamente nos backends ativos. Escreva a consulta e pressione Enter ou <strong>Buscar</strong>.</td></tr>
+                            <tr><td><strong>Inbox</strong></td><td>Adicionar texto com nome opcional, salvar itens para ingestão e acompanhar arquivos pendentes.</td></tr>
+                            <tr><td><strong>Gerir</strong></td><td>Ver captura contínua e coleções, exportar ou atualizar o estado e apagar registros.</td></tr>
+                            <tr><td><strong>Motores</strong></td><td>Conferir disponibilidade, latência, capacidade e módulos locais de busca e embeddings.</td></tr>
+                            <tr><td><strong>Filesystem</strong></td><td>Definir as pastas autorizadas para operações de arquivo e as pastas monitoradas para ingestão.</td></tr>
+                            <tr><td><strong>Config</strong></td><td>Conectar o banco local ou um servidor externo, ajustar porta, caminho do banco e prefixo das coleções.</td></tr>
                         </tbody>
                     </table>
                 </div>
 
-                <h3>Como o conhecimento é organizado</h3>
-                <ul>
-                    <li><strong>Episódico</strong> — o que aconteceu (sessões, missões, decisões).</li>
-                    <li><strong>Semântico</strong> — fatos e conceitos do domínio.</li>
-                    <li><strong>Procedural</strong> — como se faz (receitas que funcionaram).</li>
-                    <li><strong>Identidade</strong> — quem é quem, preferências, contexto do projeto.</li>
-                </ul>
-
                 <h3>Alimentar a memória</h3>
                 <ol class="steps">
-                    <li><strong>Sozinha:</strong> decisões relevantes da conversa são enfileiradas e gravadas em lote, sem travar o chat.</li>
-                    <li><strong>Pela Inbox:</strong> cole um texto, dê um nome, salve.</li>
-                    <li><strong>Por pasta monitorada:</strong> aponte um diretório e a IDE ingere o conteúdo, sem reprocessar o que não mudou.</li>
+                    <li>Use <strong>+ Guardar Memória</strong> para criar um registro diretamente.</li>
+                    <li>Na aba <strong>Inbox</strong>, informe um nome se quiser, escreva o conteúdo e escolha <strong>Salvar no Inbox</strong>.</li>
+                    <li>Para ingerir arquivos, adicione uma pasta monitorada. A IDE examina os arquivos no local; a tela informa que não os move nem os apaga.</li>
+                    <li>Acompanhe <strong>Arquivos pendentes</strong> e use <strong>Drenar inbox</strong> para processar os itens em fila.</li>
                 </ol>
 
-                <div class="note">
-                    <strong>Guarda anti-eco:</strong> o que já veio de uma busca na memória não é regravado
-                    como memória nova, e fragmentos triviais são descartados. Sem isso, a base incha com
-                    cópias do que ela mesma disse.
-                </div>
+                <h3>Editar e esquecer</h3>
+                <p>
+                    No Atlas, selecione uma memória para ver o conteúdo, registros relacionados e ações
+                    como <strong>Editar</strong> e <strong>Relacionar</strong>. Em <strong>Gerir</strong>,
+                    a IDE avisa que apagar registros ou uma coleção é definitivo e não tem desfazer.
+                    Confira a coleção antes de confirmar qualquer exclusão.
+                </p>
 
                 <figure class="shot">
                     <img src="https://raw.githubusercontent.com/StudioCodeAI/Lya-Studio-Coder/main/assets/screenshots/memoria.png" alt="Painel de memória" loading="lazy">
-                    <figcaption>Memória Deep — coleções, importância e o velocímetro com telemetria real.</figcaption>
+                    <figcaption>Memória Deep — painel de consulta e organização de conhecimento.</figcaption>
                 </figure>
             </section>
 
             <!-- 14 -->
-            <section id="core5">
+                        <section id="core5">
                 <h2><span class="num">14</span>Core5 e backends de memória</h2>
-                <p class="manual-lead">Qual motor de memória usar — e a resposta curta é: não mexa, já vem certo.</p>
+                <p class="manual-lead">Core5 é a camada de memória; o modelo de IA continua sendo quem raciocina. Escolha o armazenamento conforme seu uso e confira o estado no painel.</p>
 
-                <h3>Core5 (padrão, embutido)</h3>
-                <ul>
-                    <li>Roda <strong>dentro do processo da IDE</strong>. Não exige Python, Docker nem serviço em segundo plano.</li>
-                    <li>Embedding <strong>nomic-embed-text-v1.5, 768 dimensões</strong>.</li>
-                    <li>Cascata segura: embedding online (chave resolvida da carteira) → modelo local na CPU → guarda que <strong>descarta vetor de dimensão incompatível</strong>. É por isso que a base não corrompe.</li>
-                    <li><strong>Velocímetro</strong> com embeddings por segundo, latência, fonte ativa e capacidade — telemetria real, não enfeite.</li>
-                </ul>
-
-                <h3>ChromaDB (legado, opcional)</h3>
+                <h3>Memória local e motores</h3>
                 <p>
-                    É o motor anterior, que precisava de Python à parte. Continua disponível e só participa
-                    das buscas se você habilitar. Faz sentido ligar <strong>apenas</strong> se você já tem uma
-                    base ChromaDB de uma versão anterior e quer consultá-la. Os dois podem rodar juntos:
-                    cada busca consulta os motores habilitados e mescla os resultados sem duplicar.
+                    A aba <strong>Motores</strong> mostra os componentes disponíveis nesta instalação,
+                    incluindo a busca vetorial local, os modelos de embedding e seus estados. A tela
+                    separa o mecanismo de busca do modelo que transforma textos em vetores. Alguns
+                    módulos são baixados para o perfil do usuário e podem continuar downloads
+                    interrompidos.
+                </p>
+                <p>
+                    O painel pode mostrar motores locais e remotos ao mesmo tempo. Use
+                    <strong>Verificar tudo</strong> para consultar o estado e leia o nome do motor,
+                    modelo, dimensão e origem antes de interpretar os números de latência ou capacidade.
+                </p>
+
+                <h3>Conectar NEURO_CORE / ChromaDB</h3>
+                <p>
+                    Na aba <strong>Config</strong>, a opção <strong>DB Local (auto)</strong> permite que
+                    a IDE inicie o ChromaDB local usando o caminho e a porta definidos ali.
+                    <strong>DB Externo (URL)</strong> aponta para um servidor que já esteja rodando.
+                    Ajuste o prefixo das coleções apenas se precisar separar conjuntos de memória e
+                    selecione <strong>Salvar &amp; Conectar</strong> para aplicar a configuração.
                 </p>
 
                 <h3>Compartilhar memória com outras ferramentas</h3>
                 <p>
-                    A IDE fala <strong>MCP</strong> com uma instância externa do Core5 — assim uma CLI de
-                    agente e a IDE trabalham sobre o mesmo contexto do mesmo projeto. O indicador de status
-                    só acende quando a conexão foi <em>provada</em> por handshake real. Como conectar:
+                    O serviço Core5 pode ser conectado a clientes compatíveis por MCP. Isso permite
+                    compartilhar contexto com outras ferramentas sem confundir o servidor de memória
+                    com o modelo que atende às conversas. Confira o estado da conexão antes de depender
+                    de uma memória compartilhada. Como configurar clientes e ferramentas MCP:
                     <a class="link" href="#mcp">§18</a>.
                 </p>
 
-                <h3>Cicatrizes: aprender com o próprio erro</h3>
+                <h3>Gestão e retenção</h3>
                 <p>
-                    Quando um erro de build é resolvido, a receita vira uma <strong>cicatriz</strong>
-                    consultável — da próxima vez que o mesmo erro aparecer, a IA já entra sabendo o
-                    caminho. Cicatriz só nasce de <strong>sucesso comprovado</strong> (código de saída real
-                    do comando), nunca de uma IA alegando que consertou.
+                    A aba <strong>Gerir</strong> apresenta captura contínua, filas, coleções e exportação.
+                    A área de risco avisa quando uma exclusão não pode ser desfeita. Na aba
+                    <strong>Filesystem</strong>, pastas monitoradas são ingeridas no local; não são
+                    movidas nem apagadas pela ingestão.
                 </p>
 
+                <h3>Cicatrizes</h3>
+                <p>
+                    O catálogo pode guardar cicatrizes consultáveis para registrar erros e mitigações.
+                    Consulte os detalhes no Atlas antes de reutilizar uma solução: o contexto e a
+                    versão do projeto podem mudar.
+                </p>
             </section>
 
             <!-- 15 -->
@@ -879,57 +897,88 @@
             </section>
 
             <!-- 22 -->
-            <section id="publisher">
+                        <section id="publisher">
                 <h2><span class="num">22</span>Lya Publisher — publicar na Microsoft Store</h2>
                 <p class="manual-lead">
-                    Da versão ao pacote submetido, sem sair da IDE. É assim que a própria Lya se publica.
+                    O painel conecta o projeto ao Microsoft Partner Center e oferece um atalho manual
+                    e o fluxo recomendado Lya Build Releases (LBR). O Publisher pode preparar e enviar
+                    uma submissão; a publicação final no fluxo LBR fica atrás de uma aprovação humana.
                 </p>
 
-                <h3>Preparar uma vez</h3>
+                <h3>Preparar a conta e a listagem</h3>
                 <ol class="steps">
-                    <li>Tenha uma conta de desenvolvedor no <strong>Partner Center</strong> e um app reservado.</li>
-                    <li>Cadastre as credenciais (Entra ID) na <strong>Carteira de contas</strong> — elas são cifradas com AES-256-GCM, como qualquer chave.</li>
-                    <li>Prepare as <strong>screenshots obrigatórias</strong> (mínimo 1366×768) — arraste e solte no painel.</li>
+                    <li>Tenha uma conta de desenvolvedor no <strong>Partner Center</strong> e um aplicativo reservado.</li>
+                    <li>Cadastre as credenciais Entra ID necessárias na <strong>Carteira de contas</strong> e confirme a conexão com <strong>Testar conexão</strong>. O diagnóstico informa qual etapa de conta, campos, token ou aplicativo está faltando.</li>
+                    <li>Prepare pelo menos uma captura de tela em <strong>PNG ou JPG, com no mínimo 1366 × 768 pixels</strong>. Arraste as imagens para a área Screenshots ou clique nela para selecionar arquivos.</li>
                 </ol>
 
-                <h3>Publicar</h3>
+                <h3>Definir a versão e as notas</h3>
                 <ol class="steps">
-                    <li>Abra o painel <strong>Lya Publisher</strong>.</li>
-                    <li>Rode o <strong>dry-run</strong> primeiro: ele percorre o pipeline sem submeter nada.</li>
-                    <li><strong>Bump de versão</strong> — a IDE atualiza todos os arquivos de versão do projeto de uma vez.</li>
-                    <li><strong>Build + empacotamento</strong> geram o pacote de instalação.</li>
-                    <li>Em <strong>Pacote a enviar</strong>, escolha explicitamente o pacote pela versão e pelo hash — nada de adivinhação sobre qual arquivo subiu.</li>
-                    <li><strong>Enviar.</strong> O log ao vivo acompanha upload e submissão; o histórico guarda cada envio.</li>
+                    <li>Confira <strong>Atual</strong>, lida do <code>package.json</code> do projeto aberto, e informe a versão em <strong>Próxima</strong>.</li>
+                    <li>Os botões <strong>+Patch</strong>, <strong>+Minor</strong> e <strong>+Major</strong> preenchem o campo da próxima versão. Eles não alteram sozinhos os arquivos nem iniciam um build.</li>
+                    <li>Escreva as notas de versão no campo <strong>O que há de novo</strong> (até 1500 caracteres). O texto é enviado às listagens pt-BR e en-US durante a publicação.</li>
+                </ol>
+
+                <h3>Opção A — ensaio ou pipeline manual</h3>
+                <p>
+                    A área <strong>Pipeline</strong> é um atalho manual sem as etapas de aprovação do
+                    LBR. Use <strong>Dry Run</strong> para exercitar o fluxo sem enviar à Store.
+                    <strong>Build + Gerar MSIX</strong> compila e empacota o projeto; essa ação, sozinha,
+                    não submete nada à Store. <strong>Só Publicar (skip build)</strong> usa o MSIX mais
+                    recente. <strong>Publicar na Store</strong> envia o pacote selecionado ao Partner
+                    Center; confira a versão e o pacote antes de usar esse atalho.
+                </p>
+                <div class="note warn">
+                    <strong>Atenção:</strong> a área Pipeline é identificada como manual e sem gate.
+                    A opção <em>Publicação manual</em> exige uma etapa final no Partner Center. Não
+                    confunda o envio do pacote com a aprovação ou a disponibilização pública da versão.
+                </div>
+
+                <h3>Opção B — fluxo recomendado LBR</h3>
+                <ol class="steps">
+                    <li>Comece com <strong>Dry-run (sem build/rede)</strong> marcado para ensaiar o fluxo sem compilar nem enviar dados à rede.</li>
+                    <li>Quando estiver pronto para uma submissão real, revise versão, notas, capturas, conta conectada e projeto aberto; então rode o LBR até o gate.</li>
+                    <li><strong>Fase 0 — Fabricação:</strong> compila e audita o bundle, procura arquivos indevidos e segredos, e gera hashes.</li>
+                    <li><strong>Fase 1 — Submissão:</strong> reúne evidências do Defender (WDSI) e envia a submissão ao Partner Center. O processo para nessa etapa.</li>
+                    <li><strong>Fase 2 — Publicação:</strong> só ocorre depois que uma pessoa aprova em <strong>Aprovar &amp; Publicar</strong> no gate. Essa etapa cria o release no GitHub e atualiza a vitrine e o Winget.</li>
                 </ol>
 
                 <div class="note">
-                    <strong>Guia detalhado:</strong> a configuração completa (manual ou delegada à IA) está em
-                    <a class="link" href="https://github.com/StudioCodeAI/Lya-Studio-Coder/blob/main/docs/LYA-PUBLISHER-SETUP.md" target="_blank" rel="noopener">LYA-PUBLISHER-SETUP.md</a>.
+                    <strong>Depois do envio:</strong> consulte o histórico do Publisher e o estado da
+                    listagem no Partner Center. Uma submissão pode aguardar certificação antes de ficar
+                    disponível aos usuários.
                 </div>
 
                 <figure class="shot">
-                    <img src="https://raw.githubusercontent.com/StudioCodeAI/Lya-Studio-Coder/main/assets/screenshots/publisher.png" alt="Lya Publisher" loading="lazy">
-                    <figcaption>Publisher com pipeline, seleção de pacote, screenshots e log ao vivo.</figcaption>
+                    <img src="https://raw.githubusercontent.com/StudioCodeAI/Lya-Studio-Coder/main/assets/screenshots/publisher.png" alt="Painel Lya Publisher" loading="lazy">
+                    <figcaption>Lya Publisher — versão, notas, pipeline manual, LBR e área de capturas da listagem.</figcaption>
                 </figure>
             </section>
 
             <!-- 23 -->
-            <section id="seguranca">
+                        <section id="seguranca">
                 <h2><span class="num">23</span>Segurança e sandbox</h2>
-                <p class="manual-lead">O que a IA pode tocar — e o que ela não alcança de jeito nenhum.</p>
+                <p class="manual-lead">Revise os diretórios autorizados antes de permitir que agentes leiam ou alterem arquivos.</p>
 
                 <ul>
-                    <li><strong>Sandbox de caminhos:</strong> o agente só lê e escreve dentro dos diretórios autorizados. Tentativa de sair da árvore permitida é recusada, inclusive por caminho relativo malicioso.</li>
-                    <li><strong>Credenciais cifradas</strong> em repouso (AES-256-GCM), com a chave mestra restrita ao seu usuário do sistema.</li>
-                    <li><strong>Servidor local fechado:</strong> a IDE só aceita requisições da própria máquina.</li>
-                    <li><strong>Trilha de auditoria:</strong> as ações do agente ficam registradas — e edições podem ser revertidas.</li>
-                    <li><strong>Teto de custo</strong> por missão, que aborta de verdade ao estourar.</li>
+                    <li><strong>Sandbox de arquivos:</strong> a aba <strong>Memory Deep → Filesystem</strong> lista os diretórios permitidos e valida o caminho no servidor em cada operação.</li>
+                    <li><strong>Configure a primeira pasta:</strong> a própria tela informa que, sem nenhum diretório cadastrado, o sandbox fica em modo aberto, sem restrição. Adicione somente as pastas que a IDE precisa acessar.</li>
+                    <li><strong>Subdiretórios:</strong> autorizar uma pasta também autoriza seus subdiretórios. Prefira a raiz do projeto necessário em vez de uma unidade inteira.</li>
+                    <li><strong>Pedidos de acesso:</strong> quando uma operação tenta sair dos caminhos permitidos, a IDE bloqueia e apresenta um pedido de permissão no chat.</li>
+                    <li><strong>Configuração:</strong> a lista é salva em <code>fs-allowed-paths.json</code> e validada pelo servidor em cada operação de arquivo.</li>
+                    <li><strong>Credenciais:</strong> as credenciais de provedores são mantidas cifradas no dispositivo conforme a configuração da IDE.</li>
                 </ul>
 
                 <div class="note warn">
-                    <strong>Túnel de compartilhamento:</strong> enquanto ligado, sua IDE local fica acessível
-                    publicamente por uma URL temporária. É ótimo para testar de outro dispositivo ou receber
-                    webhook — e péssimo para esquecer ligado. Pare quando terminar.
+                    <strong>Antes de executar um agente:</strong> confirme qual workspace está aberto,
+                    quais pastas estão permitidas e qual nível de autonomia foi atribuído ao agente.
+                    O sandbox limita caminhos de arquivo; ele não substitui a revisão de comandos,
+                    modelos conectados ou dados enviados a provedores hospedados.
+                </div>
+
+                <div class="note warn">
+                    <strong>Túnel de compartilhamento:</strong> se você habilitar o túnel, a IDE local
+                    fica acessível por uma URL temporária. Desligue-o quando terminar o teste.
                 </div>
             </section>
 
